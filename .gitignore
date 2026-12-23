@@ -1,0 +1,48 @@
+# macOS Finder metadata & IDEs
+.DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.idea/
+
+# Python bytecode
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Xcode & Swift
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+DerivedData/
+build/
+.build/
+.swiftpm/
+Packages/*/Package.resolved
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.playground/timeline.xctimeline
+
+# Local secrets & environment files
+.env
+.env.*
+.dev.vars
+Secrets.xcconfig
+Config.local.xcconfig
+
+# Downloaded GTFS raw archives & generated SQLite database (rebuild via Tools/gtfs-builder/build_krakow_db.py)
+Tools/gtfs-builder/.cache/
+*.gtfs.zip
+WidgetNineHub/SharedResources/*.sqlite
+WidgetNineHub/SharedResources/*.sqlite.tmp
+
+# Cloudflare Worker / Node
+Backend/config-worker/wrangler.toml
+Backend/config-worker/node_modules/
+Backend/config-worker/.wrangler/
+Backend/config-worker/dist/

@@ -1,0 +1,7 @@
+// Base configuration shared by both WidgetNineHub and WidgetNineHubExtension.
+// Create `WidgetNineHub/Config.local.xcconfig` (ignored by git) from `Config.example.xcconfig`
+// to inject your Cloudflare Worker URL and API_TOKEN into both targets at build time.
+WIDGET_SYNC_URL =
+WIDGET_SYNC_TOKEN =
+
+#include? "Config.local.xcconfig"

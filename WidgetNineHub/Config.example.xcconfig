@@ -1,0 +1,7 @@
+// Copy this file to `WidgetNineHub/Config.local.xcconfig` (ignored by git)
+// and fill in your free Cloudflare Worker URL & API_TOKEN so BOTH the Main App
+// and Widget Extension share sync credentials on a free Apple ID.
+//
+// Note: In `.xcconfig`, `//` starts a comment, so write `https:/$()/...`!
+WIDGET_SYNC_URL = https:/$()/widget-nine-hub-config.YOUR-SUBDOMAIN.workers.dev
+WIDGET_SYNC_TOKEN = REPLACE_WITH_YOUR_SECRET_TOKEN_MIN_16_CHARS

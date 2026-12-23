@@ -1,0 +1,9 @@
+name = "widget-nine-hub-config"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+[[kv_namespaces]]
+binding = "CONFIG_KV"
+# Copy this file to `wrangler.toml` (ignored by git) and replace with the ID printed by:
+# npx wrangler kv namespace create CONFIG_KV
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
